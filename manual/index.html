@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마감재 비교 사용자 매뉴얼 Ver-6.1 · MANMIN</title>
+<meta name="description" content="마감재 비교 MANMIN Ver-6.1 사용자 매뉴얼 — 33분류 199종 마감재 나란히 비교 · 조달청 2026 하반기 단가 · 단가 찾기 · A4 비교표">
+<meta name="author" content="김만민 건축사 · ㈜대성건축사사무소">
+<meta name="theme-color" content="#785a28"><meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="./assets/fonts/manmin-fonts.css">
+<style>:root{--mh-a:#14110b;--mh-b:#785a28;--mh-c:#8f6b2e;--mh-accent:#f1cd7c;--mh-shadow:rgba(120,90,40,.35);--mh-btn-ink:#785a28;--mh-veil:0.25;--mh-bp:50%}
+
+:root{
+  --navy:#2D3A8C;--navy-d:#1F2A6B;--navy-l:#E9ECF8;--accent:#F4A261;--accent-d:#C97A3A;--accent-l:#FDF1E7;
+  --bg:#F8F9FA;--card:#FFFFFF;--text:#1A1A2E;--text2:#4A4F66;--line:#DDE1EA;--ok:#0F766E;--ng:#B42318;
+  --r:12px;--pad:24px;--shadow:0 4px 20px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--navy)}a:hover{color:var(--accent-d)}
+code,kbd,.mono{font-family:var(--font-mono);font-size:.9em}
+code{background:var(--navy-l);color:var(--navy-d);padding:1px 6px;border-radius:5px}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:#fff}
+/* 상단 */
+.top{position:relative;background:linear-gradient(135deg,var(--mh-a),var(--mh-b) var(--mh-bp),var(--mh-c));color:#fff;box-shadow:0 2px 20px var(--mh-shadow)}
+.top::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,var(--mh-veil));pointer-events:none}
+.top-in{position:relative;max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;padding:40px 24px 32px}
+.eyebrow{font-family:var(--font-brand);font-weight:700;font-size:12px;letter-spacing:.18em;color:var(--mh-accent)}
+.top h1{font-size:28px;font-weight:900;margin:8px 0 6px;line-height:1.35}
+.top .sub{opacity:.9;margin:0}
+.mh-main{flex:1 1 640px;min-width:0}
+.mh-eb{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mh-ver{font:700 11px var(--font-brand);background:var(--mh-accent);color:#1A1A2E;border-radius:999px;padding:1px 10px}
+.mh-meta{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.9)}
+.mh-act{display:flex;gap:10px;flex-wrap:wrap}
+.mh-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;font-size:15px;text-decoration:none}
+.mh-btn.pri{background:#fff;color:var(--mh-btn-ink);font-weight:700}
+.mh-btn.sec{border:1px solid rgba(255,255,255,.45);color:#fff}
+.mh-btn.pri:hover{background:var(--mh-accent);color:#1A1A2E}.mh-btn.sec:hover{background:rgba(255,255,255,.12);color:#fff}
+.mh-btn:focus-visible{outline:3px solid var(--mh-accent);outline-offset:2px}
+.mh-prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:50;pointer-events:none}
+.mh-prog i{display:block;height:100%;width:0;background:var(--mh-accent)}
+.toc-sum{display:none}
+/* 레이아웃 */
+.wrap{max-width:1240px;margin:0 auto;padding:28px 24px 80px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px}
+nav.toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 16px;font-size:14px}
+nav.toc h2{font-size:13px;letter-spacing:.12em;color:var(--text2);margin:0 0 8px}
+nav.toc ol{list-style:none;margin:0;padding:0}
+nav.toc li a{display:block;padding:5px 8px;border-radius:8px;text-decoration:none;color:var(--text)}
+nav.toc li a:hover,nav.toc li a.on{background:var(--navy-l);color:var(--navy)}
+nav.toc li.sub a{padding-left:20px;font-size:13px;color:var(--text2)}
+main{min-width:0}
+section.ch{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:var(--pad) calc(var(--pad) + 8px);margin-bottom:28px}
+section.ch>h2{font-size:24px;font-weight:700;color:var(--navy);margin:0 0 4px;display:flex;align-items:baseline;gap:10px}
+section.ch>h2 .n{font-family:var(--font-brand);font-weight:700;font-size:14px;color:#fff;background:var(--navy);border-radius:8px;padding:2px 9px}
+section.ch>.lead{color:var(--text2);margin:0 0 18px}
+h3{font-size:19px;color:var(--navy-d);margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--line)}
+h3:first-of-type{border-top:0}
+h4{font-size:16px;margin:22px 0 8px}
+p{margin:8px 0}
+ul,ol{padding-left:22px}
+.note,.tip,.warn{border-radius:10px;padding:12px 16px;margin:14px 0;font-size:15px}
+.note{background:var(--navy-l);border-left:4px solid var(--navy)}
+.tip{background:var(--accent-l);border-left:4px solid var(--accent)}
+.warn{background:#FEF3F2;border-left:4px solid var(--ng)}
+.note b:first-child,.tip b:first-child,.warn b:first-child{margin-right:6px}
+/* 표 */
+.tbl{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--navy-l);color:var(--navy-d);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-family:var(--font-mono);white-space:nowrap}
+.ok{color:var(--ok);font-weight:700}.ng{color:var(--ng);font-weight:700}
+/* 그림 */
+figure.shot{margin:18px 0 26px}
+figure.shot .frame{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in}
+figure.shot img{display:block;width:100%;height:auto}
+figure.narrow{max-width:420px}
+.pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--accent);color:#1A1A2E;font:700 13px/26px var(--font-mono);text-align:center;box-shadow:0 0 0 3px #fff,0 2px 8px rgba(0,0,0,.35);pointer-events:none}
+figcaption{font-size:14px;color:var(--text2);margin-top:8px}
+.fno{font-family:var(--font-mono);font-size:11px;background:var(--navy);color:#fff;border-radius:6px;padding:1px 7px;margin-right:8px}
+ol.legend{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 16px;font-size:14px}
+ol.legend li{display:flex;gap:8px;align-items:flex-start}
+ol.legend b{flex:0 0 22px;height:22px;border-radius:50%;background:var(--accent);font:700 12px/22px var(--font-mono);text-align:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+/* 단계 */
+.steps{counter-reset:st;list-style:none;padding:0;margin:16px 0}
+.steps>li{counter-increment:st;position:relative;padding:4px 0 18px 54px;border-left:2px solid var(--line);margin-left:18px}
+.steps>li:last-child{border-left-color:transparent}
+.steps>li::before{content:counter(st);position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font:700 15px/36px var(--font-mono);text-align:center;box-shadow:0 0 0 4px var(--bg)}
+.steps>li>b.t{display:block;font-size:17px;color:var(--navy-d);margin-bottom:2px}
+/* 수식 */
+.eq{font-family:var(--font-mono);background:#0F1630;color:#E8ECFF;border-radius:10px;padding:14px 18px;margin:12px 0;overflow-x:auto;font-size:14px;line-height:1.9;white-space:pre}
+.eq .c{color:#9AA6D6}
+.svgbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:14px 0;overflow-x:auto}
+.svgbox svg{display:block;width:100%;min-width:640px;height:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:16px;background:#fff}
+.card h5{margin:0 0 4px;font-size:15px;color:var(--navy)}
+.card p{margin:0;font-size:14px;color:var(--text2)}
+footer.foot{max-width:1240px;margin:0 auto;padding:0 24px 40px;color:var(--text2);font-size:13px}
+/* 라이트박스 */
+#lb{position:fixed;inset:0;background:rgba(10,14,30,.88);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out;padding:16px}
+#lb.open{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;border:0;font-size:18px;box-shadow:var(--shadow);cursor:pointer}
+/* 반응형 5단계 */
+@media (max-width:1240px){.wrap{grid-template-columns:230px minmax(0,1fr);gap:24px}}
+@media (max-width:1024px){.wrap{grid-template-columns:1fr}nav.toc{position:static;max-height:none}nav.toc ol{columns:2}}
+@media (max-width:760px){.pair{grid-template-columns:1fr}section.ch{padding:20px 18px}.top h1{font-size:24px}}
+@media (max-width:640px){nav.toc ol{columns:1}body{font-size:15px}}
+@media (max-width:480px){.wrap,.top-in{padding-left:16px;padding-right:16px}.pin{width:22px;height:22px;font-size:11px;line-height:22px}}
+@media (max-width:400px){section.ch>h2{font-size:20px}}
+/* v-mh1 D4 접이식 목차 · D9 터치 44px (≤1024px) */
+@media (max-width:1024px){
+  nav.toc{padding:0 16px}
+  nav.toc .toc-sum{display:flex;align-items:center;justify-content:space-between;min-height:48px;font-weight:700;font-size:14px;color:var(--navy);cursor:pointer;list-style:none}
+  nav.toc .toc-sum::-webkit-details-marker{display:none}
+  nav.toc details:not([open]) ol,nav.toc details:not([open]) h2{display:none}
+  nav.toc details[open]{padding-bottom:12px}
+  nav.toc li a{display:flex;align-items:center;min-height:44px;padding:0 8px}
+}
+/* v-mh1 D5 좁은 화면 헤드 */
+@media (max-width:640px){
+  .top-in{padding:28px 16px 24px;gap:16px}.top h1{font-size:22px}.top .sub{font-size:13px}.mh-meta{font-size:12px}
+  .mh-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.mh-btn{padding:0 8px;font-size:14px}
+}
+@media (max-width:480px){.eyebrow{letter-spacing:.04em}.mh-eb{gap:8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* A4 인쇄 */
+@page{size:A4;margin:14mm 12mm 14mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;font-size:10.5pt}
+  nav.toc,.totop,#lb{display:none!important}
+  .wrap{display:block;padding:0}
+  section.ch{box-shadow:none;padding:0 0 8mm;margin:0;break-before:page}
+  main{padding-bottom:8mm}
+  section.ch:first-of-type{break-before:auto}
+  figure.shot,.tbl,.eq,.svgbox,.note,.tip,.warn,.steps>li{break-inside:avoid}
+  h3,h4{break-after:avoid}
+  .top{border-radius:0;box-shadow:none}
+  .mh-prog,.mh-act{display:none!important}
+  .mh-meta{color:#fff}
+  .pfoot{position:fixed;bottom:0;left:0;right:0;height:6mm;background:#fff;font-size:8pt;color:#666;border-top:1px solid #ccc;padding-top:1.5mm;display:flex;justify-content:space-between}
+}
+.pfoot{display:none}
+@media print{.pfoot{display:flex}}
+/* ── 좁은 화면 대응(r1 · 2026-10-12) : 화면 전용 — 인쇄·PDF에는 영향 없음 ── */
+@media screen and (max-width:640px){
+  .k1 td:first-child,.k1 th:first-child{white-space:normal}
+  /* 글 표(숫자 칸 없는 표) → 행마다 카드로 쌓기 */
+  .tbl.stack{border:0;border-radius:0;overflow:visible}
+  .tbl.stack table,.tbl.stack tbody,.tbl.stack tr,.tbl.stack td{display:block;width:auto}
+  .tbl.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tbl.stack table{background:transparent}
+  .tbl.stack tr{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px;overflow:hidden}
+  .tbl.stack td{border-bottom:1px solid var(--line);padding:8px 12px}
+  .tbl.stack tr td:last-child{border-bottom:0}
+  .tbl.stack td:first-child{background:var(--navy-l);color:var(--navy-d);font-weight:700}
+  .tbl.stack td[data-th]:not(:first-child)::before{content:attr(data-th);display:block;font-size:12px;font-weight:700;color:var(--text2);margin-bottom:2px}
+  .tbl.stack.c2 td[data-th]:not(:first-child)::before{display:none}
+  .tbl.stack td:empty{display:none}
+  /* 숫자 표 → 표 모양 유지, 글자·여백 축소, 넘치면 좌우로 밀기(오른쪽 그림자로 표시) */
+  .tbl:not(.stack){background:linear-gradient(to right,#fff 30%,rgba(255,255,255,0)) left/40px 100% no-repeat local,linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) right/40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(26,26,46,.22),transparent) right/12px 100% no-repeat scroll,#fff}
+  .tbl:not(.stack) table{font-size:13px;background:transparent}
+  .tbl:not(.stack) th,.tbl:not(.stack) td{padding:7px 8px}
+  /* 수식 → 줄바꿈 허용 */
+  .eq{white-space:pre-wrap;word-break:keep-all;font-size:13px;line-height:1.75;padding:12px 14px}
+  .eq .c{display:block;padding-left:1em}
+  .svgbox{position:relative}
+  .svgbox::after{content:"← 좌우로 밀어서 보기 →";display:block;text-align:center;font-size:12px;color:var(--text2);margin-top:6px;position:sticky;left:0}
+  ol.legend{grid-template-columns:1fr}
+  .steps>li{padding-left:34px;margin-left:14px}
+}
+.rev{white-space:nowrap}
+@media print{.rev{display:none}}
+/* v-mh1 D6 다크 모드(화면 전용 · 헤드 색 불변 · 그림과 흐름도는 흰 바탕 유지) */
+@media screen and (prefers-color-scheme:dark){
+  :root{--bg:#0F1420;--card:#171D2C;--text:#E6E8EF;--text2:#A9AFC3;--line:#2A3245;--navy-l:#232B45;--accent-l:#33281D;--shadow:0 4px 20px rgba(0,0,0,.35)}
+  a,section.ch>h2,h3,.steps>li>b.t,.card h5,nav.toc li a.on,nav.toc .toc-sum{color:#AEB8F5}
+  a:hover{color:#F4A261}
+  code{background:var(--navy-l);color:#C9D0FA}
+  kbd{background:var(--card);color:var(--text)}
+  table,.card,nav.toc,section.ch{background:var(--card)}
+  th{background:var(--navy-l);color:#C9D0FA}
+  .note{border-left-color:#7F8CE0}
+  .warn{background:#3A1F22}
+  .ok{color:#5EEAD4}.ng{color:#FDA29B}
+  figure.shot .frame,.svgbox{background:#fff;border-color:var(--line)}
+  .tbl.stack tr{background:var(--card)}
+  .tbl.stack td:first-child{color:#C9D0FA}
+  .tbl:not(.stack){background:var(--card)}
+}
+@media screen and (prefers-color-scheme:dark) and (max-width:640px){
+  .tbl:not(.stack){background:linear-gradient(to right,var(--card) 30%,rgba(23,29,44,0)) left/40px 100% no-repeat local,linear-gradient(to left,var(--card) 30%,rgba(23,29,44,0)) right/40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.5),transparent) right/12px 100% no-repeat scroll,var(--card)}
+}
+</style>
+</head><body>
+<div class="mh-prog" aria-hidden="true"><i></i></div>
+<header class="top"><div class="top-in">
+<div class="mh-main">
+<div class="mh-eb"><span class="eyebrow">MANMIN ENGINEERING · USER MANUAL</span><span class="mh-ver">Ver-6.1</span></div>
+<h1>마감재 비교 사용자 매뉴얼</h1>
+<p class="sub">부위 · 분류 → 같은 분류 2 ~ 4종 나란히 비교 → 조달청 단가 · 단가 찾기 → A4 비교표 · CSV</p>
+<p class="mh-meta">2026-12-03 · 김만민 건축사 · ㈜대성건축사사무소 · MANMIN 건축마감재비교 ver0.2 · 조달청 나라장터 가격정보 · 피난ㆍ방화구조 규칙 제24조</p>
+</div>
+<div class="mh-act"><a class="mh-btn pri" href="../index.html" aria-label="마감재 비교 열기">▶ 도구 열기</a><a class="mh-btn sec" href="마감재비교_사용자매뉴얼_Ver-6.1.pdf" download>⤓ PDF (A4)</a></div>
+</div></header>
+<div class="wrap"><nav class="toc" aria-label="목차"><details open><summary class="toc-sum">목차 <span aria-hidden="true">▾</span></summary><h2>목차</h2><ol><li><a href="#ch0">0. 이 매뉴얼에 대하여</a></li><li><a href="#ch1">1. 한눈에 보기</a></li><li class="sub"><a href="#s1-1">화면 구성</a></li><li class="sub"><a href="#s1-2">작업 탭</a></li><li class="sub"><a href="#s1-3">이용 잠금</a></li><li class="sub"><a href="#s1-4">설치·보관·매뉴얼</a></li><li><a href="#ch2">2. 따라하기</a></li><li><a href="#ch3">3. 탭별 기능 상세</a></li><li class="sub"><a href="#s3-1">① 찾기</a></li><li class="sub"><a href="#s3-2">② 분류</a></li><li class="sub"><a href="#s3-3">사업 정보</a></li><li class="sub"><a href="#s3-4">③ 재료</a></li><li class="sub"><a href="#s3-5">④ 나란히 비교</a></li><li class="sub"><a href="#s3-6">⑤ 단가</a></li><li class="sub"><a href="#s3-7">⑥ 조달청 단가 찾기</a></li><li class="sub"><a href="#s3-8">보강 재료</a></li><li class="sub"><a href="#s3-9">비교표 출력</a></li><li class="sub"><a href="#s3-10">자료·확인목록 탭</a></li><li class="sub"><a href="#s3-11">안내 창</a></li><li class="sub"><a href="#s3-12">휴대전화 화면</a></li><li><a href="#ch4">4. 자료·표기 해설</a></li><li class="sub"><a href="#s4-1">원본 비교표</a></li><li class="sub"><a href="#s4-2">보강 재료</a></li><li class="sub"><a href="#s4-3">조달청 단가</a></li><li class="sub"><a href="#s4-4">표기 읽는 법</a></li><li class="sub"><a href="#s4-5">마감재료 법령 안내</a></li><li class="sub"><a href="#s4-6">다루지 않는 것</a></li><li><a href="#ch5">5. 실무 작업 방법</a></li><li class="sub"><a href="#s5-1">설계 재료 선정</a></li><li class="sub"><a href="#s5-2">VE 대안 비교</a></li><li class="sub"><a href="#s5-3">시공·감리 자재 검토</a></li><li><a href="#ch6">6. 문제 해결·FAQ</a></li><li><a href="#ch7">부록</a></li><li class="sub"><a href="#a1">예제 입력·결과</a></li><li class="sub"><a href="#a2">버전 변경 내역</a></li><li class="sub"><a href="#a3">용어</a></li></ol></details></nav><main><style>
+#fig-s00_lock{max-width:420px}
+#fig-s03_find,#fig-s03b_search,#fig-s04_cats,#fig-s05_project,#fig-s06_items,#fig-s07_compare,#fig-s08_price,#fig-s09_onlydiff,#fig-s10_boost,#fig-s10b_boostitems,#fig-s11_glazprice,#fig-s12_pl{max-width:560px}
+#fig-s14_a4page{max-width:600px}
+#fig-s17_modal,#fig-s18_modal_calc{max-width:640px}
+.k1 td:first-child,.k1 th:first-child{white-space:nowrap}
+.pair>div{min-width:0}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+@media (max-width:760px){.tri{grid-template-columns:1fr}}
+@media print{
+  figure.shot{max-width:none!important}
+  figure.shot .frame{width:fit-content;max-width:100%}
+  figure.shot img{width:auto;height:auto;max-width:100%;max-height:118mm}
+  #fig-s07_compare img,#fig-s09_onlydiff img,#fig-s10_boost img,#fig-s14_a4page img,#fig-s15_reference img,#fig-s16_law img{max-height:200mm}
+  .pair{grid-template-columns:1fr 1fr}.tri{grid-template-columns:repeat(3,1fr)}
+  .brk .tbl{break-inside:auto}.brk tr{break-inside:avoid}.brk thead{display:table-header-group}
+}
+</style><section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
+<p class="lead">마감재 비교는 외벽 · 내벽 · 바닥 · 천장 · 지붕 · 방수 · 창호 · 단열 등 <b>33분류 199종</b> 마감재를 <b>같은 분류끼리 2 ~ 4종 나란히</b> 놓고 구성 · 성능 · 장단점을 비교하고, <b>조달청 나라장터 가격정보(2026 하반기)</b>를 함께 붙여 <b>A4 비교표 · CSV</b>로 남기는 재료 선정 참고 도구입니다. 설계 재료 선정, VE 대안 검토, 시공 자재 비교에 씁니다.</p>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">대상 프로그램</td><td class="">마감재 비교 <b>MANMIN Ver-6.1</b>(v6.1.1) — 탭 막대 「📘 매뉴얼」 단추로 이 문서가 열립니다</td></tr><tr><td class="">접속 주소</td><td class=""><a href="https://manminkim-eng.github.io/Finishing-Materials/" target="_blank" rel="noopener">manminkim-eng.github.io/Finishing-Materials</a> — <b>허가받은 이용자 전용</b>(첫 화면 비밀번호, <a href="#s1-3">1-3</a>)</td></tr><tr><td class="">매뉴얼 판</td><td class=""><b>Ver-6.1</b> · 2026-12-03 · 작성 김만민 건축사(㈜대성건축사사무소)</td></tr><tr><td class="">내려받기</td><td class=""><a href="마감재비교_사용자매뉴얼_Ver-6.1.pdf" download>PDF(A4)</a> · <a href="../index.html">마감재 비교 열기</a></td></tr><tr><td class="">예제</td><td class="">그림은 「바닥 · 세라믹타일 — 자기질 시유타일 · 자기질 무유타일 · 자기질 무유환원 타일」 3종 비교로 캡처했습니다 — 15개 항목 중 <b>값이 다른 줄 10개</b>, 조달청 단가 2종에 연결. 보강 재료 예제는 「강마루 · SPC 바닥재 · LVT(럭셔리 비닐 타일)」, 시공 단가 예제는 「3중 로이 유리 · 강화유리」</td></tr><tr><td class="">읽는 순서</td><td class="">처음이면 1장 → 2장(따라하기). 비교표를 설계 설명서 · VE 보고서 · 자재 검토에 옮기기 전에는 4장(자료 · 표기) · 5장(실무)</td></tr></tbody></table></div></div>
+<div class="note"><b>표기</b>그림 위 주황색 번호(①②…)는 그림 아래 범례 번호와 같습니다. 그림을 누르면 크게 볼 수 있습니다. 단가는 원/단위(부가가치세 별도)이며, 「자재」는 자재값, 「시공」은 재료비 + 노무비 + 경비입니다.</div>
+<div class="warn"><b>책임 한계 — 재료 선정 참고용</b>성질 · 장단점은 MANMIN 비교표 원문(작성 2010 ~ 2013 중심)과 보강 자료의 정성 설명입니다. <b>난연 표기는 자료 표기일 뿐 성능 인정이 아니며</b>, 이 도구는 마감재료 적합 판정을 하지 않습니다. 적용 전에 제품 시험성적서 · 품질인정 · 해당 기준으로 확인하십시오(<a href="#s4-5">4-5</a>). 조달청 단가는 규격 · 공종이 서로 달라 재료끼리 직접 비교하는 값이 아닙니다.</div>
+</section>
+<section class="ch" id="ch1"><h2><span class="n">01</span>한눈에 보기</h2>
+<p class="lead">설치 없이 브라우저에서 바로 실행되는 단일 페이지 앱(PWA)입니다. 재료 자료와 조달청 단가는 <b>도구 안에 내장</b>되어 있어 조회에 인터넷도 API 키도 필요 없고, 고른 재료 · 사업 정보는 <b>이 기기 브라우저에만</b> 저장됩니다.</p>
+<svg viewBox="0 0 900 210" role="img" aria-label="마감재 비교 흐름: 부위와 분류를 고르고, 같은 분류 재료 2에서 4종을 나란히 비교하고, 조달청 단가를 함께 본 뒤 A4 비교표와 CSV로 남긴다">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#785a28"/></marker></defs>
+<style>.b{fill:#F6EFE2;stroke:#785a28;stroke-width:1.5}.o{fill:#FDF1E7;stroke:#C97A3A;stroke-width:1.5}.t{font:600 14px 'Noto Sans KR','Noto Sans KR Local',sans-serif;fill:#1A1A2E}.s{font:12px 'Noto Sans KR','Noto Sans KR Local',sans-serif;fill:#4A4F66}.l{stroke:#785a28;stroke-width:1.6;fill:none;marker-end:url(#ar)}</style>
+<rect class="b" x="10" y="20" width="200" height="72" rx="10"/><text class="t" x="22" y="48">① 찾기 · 부위</text><text class="s" x="22" y="72">낱말 · 초성 · 난연 · 단가 · 자료</text>
+<rect class="b" x="240" y="20" width="200" height="72" rx="10"/><text class="t" x="252" y="48">② 분류 · ③ 재료</text><text class="s" x="252" y="72">33분류 · 같은 분류 2 ~ 4종</text>
+<rect class="b" x="470" y="20" width="200" height="72" rx="10"/><text class="t" x="482" y="48">④ 나란히 비교</text><text class="s" x="482" y="72">다른 줄 노란색 · 차이만 보기</text>
+<rect class="o" x="700" y="20" width="190" height="72" rx="10"/><text class="t" x="712" y="48">비교표 출력</text><text class="s" x="712" y="72">A4 · JPG · CSV</text>
+<path class="l" d="M210,56 L238,56"/><path class="l" d="M440,56 L468,56"/><path class="l" d="M670,56 L698,56"/>
+<rect class="b" x="240" y="122" width="430" height="66" rx="10"/><text class="t" x="252" y="148">⑤ 조달청 단가 · ⑥ 단가 찾기 (2026 하반기 내장)</text><text class="s" x="252" y="171">반기 공표값 · 부가가치세 별도 — 재료끼리 직접 비교하는 값 아님</text>
+<path class="l" d="M570,120 L570,96"/>
+</svg>
+<div class="cards">
+<div class="card"><h5>찾기 · 분류</h5><p>낱말 · 초성 검색, 부위 단추, 난연 표기 · 단가 · 자료 거르기 → <b>33분류</b></p></div>
+<div class="card"><h5>나란히 비교</h5><p>같은 분류 <b>2 ~ 4종</b> — 값이 다른 줄 노란색, 「차이만 보기」</p></div>
+<div class="card"><h5>조달청 단가</h5><p>재료 81종에 145건 연결 · 「⑥ 단가 찾기」 <b>2,541건</b> 낱말 검색</p></div>
+<div class="card"><h5>비교표</h5><p>A4 비교표(선택 · 분류 · 부위 전체) 인쇄 · PDF · JPG · CSV</p></div>
+</div>
+<h3 id="s1-1">1-1. 화면 구성</h3>
+<figure class="shot" id="fig-s01_overview"><div class="frame"><img src="images/s01_overview.webp" width="1440" height="900" loading="lazy" alt="전체 화면 — 탐색 · 비교 탭(예제)"><span class="pin" style="left:5.26%;top:13.49%">1</span><span class="pin" style="left:5.26%;top:19.93%">2</span><span class="pin" style="left:13.32%;top:25.27%">3</span><span class="pin" style="left:13.32%;top:33.86%">4</span><span class="pin" style="left:13.32%;top:47.51%">5</span><span class="pin" style="left:13.32%;top:85.06%">6</span></div><figcaption><span class="fno">S01</span>전체 화면 — 탐색 · 비교 탭(예제)</figcaption><ol class="legend"><li><b>1</b><span>작업 탭 · 📘 매뉴얼</span></li><li><b>2</b><span>요약 띠 — 부위 · 분류 · 선택 · 단가 기준</span></li><li><b>3</b><span>재료 선정 참고용 안내</span></li><li><b>4</b><span>고른 분류 · 재료(최대 4)</span></li><li><b>5</b><span>① 찾기</span></li><li><b>6</b><span>② 분류</span></li></ol></figure>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">영역</th><th class="">내용</th></tr></thead><tbody><tr><td class="">머리</td><td class="">도구 이름 · 내장 자료(33분류 · 199종 · 단가 반기 · 내장일)</td></tr><tr><td class="">요약 띠</td><td class="">부위 · 분류 · 선택 수 · 조달 단가 기준 반기</td></tr><tr><td class="">안내</td><td class="">재료 선택 참고용 — 원문 그대로 · 작성 시점 값 · 난연 표기는 자료 표기 · 단가는 조달청 반기 공표값</td></tr><tr><td class="">비교 띠</td><td class="">고른 분류와 재료 이름 · 선택 수(최대 4)</td></tr><tr><td class="">카드</td><td class="">왼쪽 ① 찾기 → ② 분류 → 사업 정보, 오른쪽 ③ 재료 → ④ 나란히 비교 → ⑤ 단가 → ⑥ 조달청 단가 찾기</td></tr></tbody></table></div></div>
+<h3 id="s1-2">1-2. 작업 탭</h3>
+<figure class="shot" id="fig-s02_tabs"><div class="frame"><img src="images/s02_tabs.webp" width="1440" height="138" loading="lazy" alt="작업 탭"><span class="pin" style="left:6.82%;top:86.33%">1</span><span class="pin" style="left:14.32%;top:86.33%">2</span><span class="pin" style="left:22.11%;top:86.33%">3</span><span class="pin" style="left:86.34%;top:86.33%">4</span></div><figcaption><span class="fno">S02</span>작업 탭</figcaption><ol class="legend"><li><b>1</b><span>탐색 · 비교</span></li><li><b>2</b><span>비교표 출력</span></li><li><b>3</b><span>자료 · 확인목록</span></li><li><b>4</b><span>📘 매뉴얼</span></li></ol></figure>
+<p>「🔎 탐색 · 비교」에서 재료를 고르고 바로 비교표를 보며, 「📄 비교표 출력」에서 A4로 출력하고, 「📊 자료 · 확인목록」에서 부위별 분류표 · 마감재료 법령 안내 · 원본 확인목록을 봅니다. 「📘 매뉴얼」은 새 탭으로 이 문서를 엽니다(인터넷 연결이 없으면 열지 않고 안내).</p>
+<h3 id="s1-3">1-3. 이용 잠금</h3>
+<div class="pair"><div><figure class="shot" id="fig-s00_lock"><div class="frame"><img src="images/s00_lock.webp" width="388" height="369" loading="lazy" alt="첫 화면 — 비밀번호 창"><span class="pin" style="left:12.51%;top:44.22%">1</span><span class="pin" style="left:12.51%;top:59.11%">2</span><span class="pin" style="left:12.51%;top:66.15%">3</span></div><figcaption><span class="fno">S00</span>첫 화면 — 비밀번호 창</figcaption><ol class="legend"><li><b>1</b><span>비밀번호 입력</span></li><li><b>2</b><span>이 기기에서 기억(끄면 이번 창만)</span></li><li><b>3</b><span>열기</span></li></ol></figure></div><div><div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">비밀번호</td><td class="">도구 관리자에게 받습니다 — 이 매뉴얼에는 적지 않습니다</td></tr><tr><td class="">이 기기에서 기억</td><td class="">켜 두면(기본) 이 브라우저에서 다음부터 묻지 않습니다. 끄면 <b>이번 창을 닫을 때까지만</b> 열립니다(공용 PC)</td></tr><tr><td class="">다시 잠그기</td><td class="">브라우저의 사이트 데이터를 지우면 다시 비밀번호를 묻습니다</td></tr><tr><td class="">잠긴 동안</td><td class="">본문 · 단추 · 인쇄가 모두 숨습니다</td></tr><tr><td class="">매뉴얼</td><td class="">이 매뉴얼은 잠금 없이 누구나 볼 수 있습니다</td></tr></tbody></table></div></div></div></div>
+<div class="note"><b>잠금의 성격</b>허가받지 않은 일반 이용을 막는 <b>이용 잠금</b>입니다. 비밀번호 원문은 도구 코드에 들어 있지 않습니다(확인용 값만 비교). 비밀번호를 다른 사람에게 전하지 마십시오.</div>
+<h3 id="s1-4">1-4. 설치·보관·매뉴얼</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">설치</td><td class="">휴대전화 · PC 브라우저의 「홈 화면에 추가」 · 「앱 설치」 — 자료가 내장되어 있어 <b>설치 뒤에는 오프라인에서도 비교 · 단가 찾기</b>가 됩니다. 매뉴얼은 온라인 전용</td></tr><tr><td class="">보관</td><td class="">비교표를 PDF · JPG로 저장하고, 비교표 · 찾은 단가는 CSV로 내려받아 엑셀에서 다시 볼 수 있습니다</td></tr><tr><td class="">입력값</td><td class="">고른 부위 · 분류 · 재료와 사업 정보는 이 기기 브라우저에만 저장(MANMIN_FIN55_V1) — 다른 기기에서는 다시 고릅니다</td></tr><tr><td class="">건물개요</td><td class="">오른쪽 아래 「건물개요」 단추로 MANMIN 도구 공통 사업 정보(사업명 · 위치 등)를 함께 씁니다</td></tr></tbody></table></div></div>
+</section>
+<section class="ch" id="ch2"><h2><span class="n">02</span>따라하기</h2>
+<p class="lead">예제 「○○ 복합문화센터 1층 로비 바닥 — 세라믹타일 3종 비교」로 처음부터 A4 비교표까지 갑니다. 고르는 즉시 표가 다시 만들어집니다(계산 단추 없음).</p>
+<ol class="steps">
+<li><b class="t">① 잠금 해제 · 부위</b>비밀번호를 넣어 엽니다(<a href="#s1-3">1-3</a>). 「① 찾기」의 부위 단추에서 <b>바닥</b>을 누르면 「② 분류」가 바닥 분류 <b>8분류</b>로 좁혀집니다.</li>
+<li><b class="t">② 분류 고르기</b>「② 분류」에서 <b>세라믹타일</b>을 누릅니다. 「③ 재료」에 그 분류의 재료 4종이 카드로 나옵니다.</li>
+<li><b class="t">③ 재료 2 ~ 4개 선택</b>카드를 눌러 「자기질 시유타일」 · 「자기질 무유타일」 · 「자기질 무유환원 타일」을 고릅니다(다시 누르면 빠짐 · 최대 4개).</li>
+<li><b class="t">④ 나란히 비교 읽기</b>「④ 나란히 비교」에 표가 생기고 머리 배지에 <b>3종 · 다른 줄 10/15</b>가 뜹니다 — 노란 줄이 재료 사이에 값이 다른 항목입니다. 「차이만 보기」를 켜면 그 줄만 남습니다(<a href="#s3-5">3-5</a>).</li>
+<li><b class="t">⑤ 단가 보기</b>표 맨 아래 「조달청 단가」 줄과 「⑤ 단가」 카드에 2026 하반기 단가가 나옵니다 — 예제는 자기질 시유타일(200×200 · 11,000원/㎡ 등)과 무유환원 타일에 연결되고, 무유타일은 같은 계열 품목이 없어 「—」입니다.</li>
+<li><b class="t">⑥ A4 비교표</b>「사업 정보」에 사업명 · 적용 부위 · 검토 목적 · 작성자를 넣고 「📄 비교표 출력」 탭에서 범위 「선택한 재료」로 「🖨️ 인쇄 / PDF 저장」(인쇄 창에서 PDF로 저장) · 「🖼️ JPG 저장」 · 「🧾 비교 CSV」.</li>
+</ol>
+<div class="pair"><div><figure class="shot" id="fig-s06_items"><div class="frame"><img src="images/s06_items.webp" width="550" height="309" loading="lazy" alt="③ 재료 — 예제 3종 선택"><span class="pin" style="left:78.32%;top:12.29%">1</span><span class="pin" style="left:6.04%;top:29.28%">2</span><span class="pin" style="left:6.04%;top:39.00%">3</span></div><figcaption><span class="fno">S06</span>③ 재료 — 예제 3종 선택</figcaption><ol class="legend"><li><b>1</b><span>분류 안 재료 수 · 선택 수</span></li><li><b>2</b><span>분류 설명</span></li><li><b>3</b><span>재료 — 눌러서 2 ~ 4개 선택</span></li></ol></figure></div><div><figure class="shot" id="fig-s08_price"><div class="frame"><img src="images/s08_price.webp" width="550" height="277" loading="lazy" alt="⑤ 단가 — 예제"><span class="pin" style="left:75.15%;top:13.60%">1</span><span class="pin" style="left:6.04%;top:34.73%">2</span></div><figcaption><span class="fno">S08</span>⑤ 단가 — 예제</figcaption><ol class="legend"><li><b>1</b><span>단가 기준 반기</span></li><li><b>2</b><span>선택 재료의 조달청 단가(자재 · 시공)</span></li></ol></figure></div></div>
+<div class="tip"><b>비교표를 읽는 법</b>노란 줄(값이 다른 항목)부터 보고, 설계 조건에 중요한 항목(흡수율 · 강도 · 시공성 · 단점)을 짚은 뒤 단가를 참고합니다. 단가는 규격이 서로 달라 줄 세우기용 값이 아닙니다 — 같은 규격으로 견적을 받아 확정하십시오.</div>
+</section>
+<section class="ch" id="ch3"><h2><span class="n">03</span>탭별 기능 상세</h2>
+<h3 id="s3-1">3-1. ① 찾기</h3>
+<div class="pair"><div><figure class="shot" id="fig-s03_find"><div class="frame"><img src="images/s03_find.webp" width="550" height="346" loading="lazy" alt="① 찾기"><span class="pin" style="left:6.04%;top:26.23%">1</span><span class="pin" style="left:6.04%;top:40.86%">2</span><span class="pin" style="left:6.04%;top:62.36%">3</span><span class="pin" style="left:51.31%;top:62.36%">4</span><span class="pin" style="left:6.04%;top:79.70%">5</span></div><figcaption><span class="fno">S03</span>① 찾기</figcaption><ol class="legend"><li><b>1</b><span>재료 이름 · 성능 낱말 검색(초성 가능)</span></li><li><b>2</b><span>부위 단추</span></li><li><b>3</b><span>난연 표기 거르기</span></li><li><b>4</b><span>조달 단가 있는 것만</span></li><li><b>5</b><span>원본 · 보강 자료 거르기</span></li></ol></figure></div><div><figure class="shot" id="fig-s03b_search"><div class="frame"><img src="images/s03b_search.webp" width="550" height="551" loading="lazy" alt="「로이」 검색 결과"><span class="pin" style="left:6.04%;top:16.77%">1</span><span class="pin" style="left:6.04%;top:60.17%">2</span></div><figcaption><span class="fno">S03</span>「로이」 검색 결과</figcaption><ol class="legend"><li><b>1</b><span>「로이」 검색</span></li><li><b>2</b><span>찾은 재료 — 누르면 그 분류로 이동해 선택</span></li></ol></figure></div></div>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">검색</td><td class="">재료 이름 · 구성 · 장단점 낱말(띄어쓰기 · 문장부호 무시), <b>초성</b>(예: ㅅㄱ)도 됩니다. 찾은 재료를 누르면 그 분류로 옮겨 선택됩니다</td></tr><tr><td class="">부위 단추</td><td class="">전체 부위 · 외벽 · 내벽 · 바닥 · 천장 · 지붕 · 방수 · 창호·유리 · 단열·흡음 · 구조·내화 — 분류 목록과 검색을 그 부위로 좁힘</td></tr><tr><td class="">난연 표기</td><td class="">불연 · 준불연 · 난연 · 불연+준불연 · 확인필요 — 원본 글자를 옮긴 <b>자료 표기</b>로 거릅니다(<a href="#s4-4">4-4</a>)</td></tr><tr><td class="">단가 표기</td><td class="">「조달 단가 있는 것」 — 조달청 단가가 붙은 재료만</td></tr><tr><td class="">자료</td><td class="">전체(원본 + 보강) · 원본 비교표만 · 보강 재료만(요즘 마감재)</td></tr></tbody></table></div></div>
+<div class="note"><b>부위가 걸려 있으면</b>검색도 그 부위 안에서만 찾습니다. 다른 부위 재료가 안 나오면 「전체 부위」를 누르십시오(그림의 「로이」는 전체 부위에서 찾은 결과).</div>
+<h3 id="s3-2">3-2. ② 분류</h3>
+<figure class="shot" id="fig-s04_cats"><div class="frame"><img src="images/s04_cats.webp" width="550" height="538" loading="lazy" alt="② 분류 — 바닥"><span class="pin" style="left:86.75%;top:7.40%">1</span><span class="pin" style="left:6.04%;top:19.36%">2</span></div><figcaption><span class="fno">S04</span>② 분류 — 바닥</figcaption><ol class="legend"><li><b>1</b><span>지금 부위의 분류 수</span></li><li><b>2</b><span>분류 — 보라 「보강」 = 요즘 마감재 분류</span></li></ol></figure>
+<p>분류는 원본 비교표의 표 단위입니다. <b>비교는 같은 분류 안에서만</b> 합니다 — 같은 표에서 나온 항목끼리라야 줄이 맞기 때문입니다. 보라색 「보강」 배지가 붙은 분류(7개)는 원본에 없는 요즘 마감재를 따로 묶은 것입니다(<a href="#s3-8">3-8</a>). 오른쪽 숫자는 재료 수입니다.</p>
+<h3 id="s3-3">3-3. 사업 정보 (출력용)</h3>
+<figure class="shot" id="fig-s05_project"><div class="frame"><img src="images/s05_project.webp" width="550" height="321" loading="lazy" alt="사업 정보"><span class="pin" style="left:6.04%;top:33.80%">1</span><span class="pin" style="left:6.04%;top:53.72%">2</span><span class="pin" style="left:51.31%;top:53.72%">3</span><span class="pin" style="left:6.04%;top:73.65%">4</span><span class="pin" style="left:67.49%;top:74.27%">5</span><span class="pin" style="left:83.08%;top:13.10%">6</span></div><figcaption><span class="fno">S05</span>사업 정보</figcaption><ol class="legend"><li><b>1</b><span>사업명</span></li><li><b>2</b><span>적용 부위 · 실명</span></li><li><b>3</b><span>검토 목적</span></li><li><b>4</b><span>작성자</span></li><li><b>5</b><span>작성일</span></li><li><b>6</b><span>자동 저장 시각</span></li></ol></figure>
+<p>A4 비교표 머리 · 서명란에만 쓰입니다. 검토 목적은 설계 재료 선정 · VE 대안 검토 · 시공 자재 비교 등에서 고릅니다. 입력은 바로 저장됩니다(카드 오른쪽 위 저장 시각).</p>
+<h3 id="s3-4">3-4. ③ 재료</h3>
+<figure class="shot" id="fig-s06_items"><div class="frame"><img src="images/s06_items.webp" width="550" height="309" loading="lazy" alt="③ 재료"><span class="pin" style="left:78.32%;top:12.29%">1</span><span class="pin" style="left:6.04%;top:29.28%">2</span><span class="pin" style="left:6.04%;top:39.00%">3</span></div><figcaption><span class="fno">S06</span>③ 재료</figcaption><ol class="legend"><li><b>1</b><span>분류 안 재료 수 · 선택 수</span></li><li><b>2</b><span>분류 설명</span></li><li><b>3</b><span>재료 — 눌러서 2 ~ 4개 선택</span></li></ol></figure>
+<p>카드마다 재료 이름, 난연 표기 배지, 「조달 단가」 배지(단가가 붙은 재료), 장점 한 줄이 보입니다. 카드를 누르면 선택(체크) · 해제되고, 다섯 번째를 고르면 「최대 4개」 안내가 뜹니다.</p>
+<h3 id="s3-5">3-5. ④ 나란히 비교</h3>
+<div class="pair"><div><figure class="shot" id="fig-s07_compare"><div class="frame"><img src="images/s07_compare.webp" width="550" height="1079" loading="lazy" alt="④ 나란히 비교 — 세라믹타일 3종"><span class="pin" style="left:75.70%;top:4.09%">1</span><span class="pin" style="left:8.58%;top:10.23%">2</span><span class="pin" style="left:6.04%;top:15.92%">3</span></div><figcaption><span class="fno">S07</span>④ 나란히 비교 — 세라믹타일 3종</figcaption><ol class="legend"><li><b>1</b><span>선택 수 · 서로 다른 줄 수</span></li><li><b>2</b><span>차이만 보기</span></li><li><b>3</b><span>나란히 비교표(노란 줄 = 값이 다름)</span></li></ol></figure></div><div><figure class="shot" id="fig-s09_onlydiff"><div class="frame"><img src="images/s09_onlydiff.webp" width="550" height="968" loading="lazy" alt="차이만 보기 켬"><span class="pin" style="left:8.58%;top:11.31%">1</span><span class="pin" style="left:6.04%;top:17.41%">2</span></div><figcaption><span class="fno">S09</span>차이만 보기 켬</figcaption><ol class="legend"><li><b>1</b><span>차이만 보기 켬</span></li><li><b>2</b><span>다른 줄 · 고정 줄만 남음</span></li></ol></figure></div></div>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">표시</th><th class="">뜻</th></tr></thead><tbody><tr><td class="">노란 줄</td><td class="">재료 사이에 값이 다른 항목 — 예제 10/15줄</td></tr><tr><td class="">차이만 보기</td><td class="">다른 줄과 고정 줄(자료 출처 · 난연 · 단가)만 남김 — 예제 15줄 → 12줄</td></tr><tr><td class="">「—」</td><td class="">원본에 값 없음. 단가 줄의 「—」는 같은 계열 조달청 품목이 없다는 뜻, 보강 재료의 난연 「—」는 등급을 일부러 넣지 않았다는 뜻</td></tr><tr><td class="">「≈ … W」</td><td class="">kcal 단위 열전도율 · 열관류율 값에 SI 환산(× 1.163)을 함께 적은 것</td></tr><tr><td class="">선택 비우기 · 이 비교 출력</td><td class="">고른 재료를 모두 빼기 / 「📄 비교표 출력」 탭으로 바로 이동</td></tr></tbody></table></div></div>
+<h3 id="s3-6">3-6. ⑤ 단가</h3>
+<div class="pair"><div><figure class="shot" id="fig-s08_price"><div class="frame"><img src="images/s08_price.webp" width="550" height="277" loading="lazy" alt="⑤ 단가 — 자재 단가"><span class="pin" style="left:75.15%;top:13.60%">1</span><span class="pin" style="left:6.04%;top:34.73%">2</span></div><figcaption><span class="fno">S08</span>⑤ 단가 — 자재 단가</figcaption><ol class="legend"><li><b>1</b><span>단가 기준 반기</span></li><li><b>2</b><span>선택 재료의 조달청 단가(자재 · 시공)</span></li></ol></figure></div><div><figure class="shot" id="fig-s11_glazprice"><div class="frame"><img src="images/s11_glazprice.webp" width="550" height="258" loading="lazy" alt="시공 단가 — 재료 · 노무 · 설치비 표시"><span class="pin" style="left:6.04%;top:37.16%">1</span></div><figcaption><span class="fno">S11</span>시공 단가 — 재료 · 노무 · 설치비 표시</figcaption><ol class="legend"><li><b>1</b><span>시공 단가 = 재료 · 노무 · 설치비 표시</span></li></ol></figure></div></div>
+<p>선택한 재료(없으면 분류 전체)의 조달청 단가를 「품명 · 규격 — 단가/단위 (자재|시공 · 공고월)」로 보입니다. <b>시공</b> 단가는 재료비 · 노무비를 나눠 적고, 재료비가 0인 설치 단가(예: 「3중 로이 유리」의 커튼월 3중유리 설치 48,965원/㎡)는 <b>「설치비, 재료값 별도」</b>로 표시합니다 — 유리 값은 따로 더해야 합니다.</p>
+<h3 id="s3-7">3-7. ⑥ 조달청 단가 찾기</h3>
+<figure class="shot" id="fig-s12_pl"><div class="frame"><img src="images/s12_pl.webp" width="550" height="567" loading="lazy" alt="⑥ 조달청 단가 찾기 — 「석고보드 9.5」"><span class="pin" style="left:80.57%;top:7.07%">1</span><span class="pin" style="left:6.04%;top:16.33%">2</span><span class="pin" style="left:77.31%;top:16.33%">3</span><span class="pin" style="left:6.04%;top:24.71%">4</span></div><figcaption><span class="fno">S12</span>⑥ 조달청 단가 찾기 — 「석고보드 9.5」</figcaption><ol class="legend"><li><b>1</b><span>내장 단가 건수</span></li><li><b>2</b><span>품명 · 규격 낱말(띄어 쓰면 모두 포함)</span></li><li><b>3</b><span>자재 · 시공 거르기</span></li><li><b>4</b><span>찾은 단가 · CSV</span></li></ol></figure>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">범위</td><td class="">2026 하반기 조달청 시설공통자재(건축) · 시장시공가격(건축) <b>전체 2,541건</b>(자재 2,168 · 시공 373) — 재료 카드와 상관없이 찾음</td></tr><tr><td class="">찾는 법</td><td class="">품명 · 규격 낱말을 띄어 쓰면 <b>모두 포함</b>한 줄만 — 예제 「석고보드 9.5」 → 12건. 자재 · 시공으로 거르기</td></tr><tr><td class="">표시</td><td class="">80줄까지 보이고 나머지는 「… 외 n건」 — 낱말을 더 넣어 좁히거나 CSV로 받습니다</td></tr><tr><td class="">키</td><td class="">쓰는 사람은 API 키가 필요 없습니다(관리자가 반기마다 갱신해 내장)</td></tr></tbody></table></div></div>
+<h3 id="s3-8">3-8. 보강 재료</h3>
+<div class="pair"><div><figure class="shot" id="fig-s10b_boostitems"><div class="frame"><img src="images/s10b_boostitems.webp" width="550" height="466" loading="lazy" alt="보강 재료 카드 — 보라 「보강」 배지"><span class="pin" style="left:6.04%;top:27.71%">1</span></div><figcaption><span class="fno">S10</span>보강 재료 카드 — 보라 「보강」 배지</figcaption><ol class="legend"><li><b>1</b><span>보라 「보강」 배지 = 일반 기술 자료 정리(제품별 확인)</span></li></ol></figure></div><div><figure class="shot" id="fig-s10_boost"><div class="frame"><img src="images/s10_boost.webp" width="550" height="1091" loading="lazy" alt="보강 재료 비교 — 강마루 · SPC · LVT"><span class="pin" style="left:6.04%;top:15.78%">1</span></div><figcaption><span class="fno">S10</span>보강 재료 비교 — 강마루 · SPC · LVT</figcaption><ol class="legend"><li><b>1</b><span>보강 재료 비교 — 자료 출처 줄 · 난연 「—」</span></li></ol></figure></div></div>
+<p>보강 재료 44종은 원본 비교표에 없는 요즘 마감재(강마루 · SPC · 포세린 대형 슬래브 · 징크 · 코르텐 등)를 일반 기술 자료로 정리한 <b>정성 설명</b>입니다. 비교표 맨 위 「자료 출처」 줄에 「보강」이 표시되고, 수치 · 난연 등급은 넣지 않았습니다. 조달청 단가는 같은 계열 품목이 있을 때만 붙였습니다 — 예제에서는 LVT만 연결되고 강마루 · SPC는 「—」입니다. <b>제품별 자료로 꼭 확인</b>하십시오.</p>
+<h3 id="s3-9">3-9. 비교표 출력</h3>
+<figure class="shot" id="fig-s13_a4"><div class="frame"><img src="images/s13_a4.webp" width="1440" height="900" loading="lazy" alt="비교표 출력 탭"><span class="pin" style="left:19.71%;top:27.04%">1</span><span class="pin" style="left:26.93%;top:26.49%">2</span><span class="pin" style="left:36.38%;top:26.49%">3</span><span class="pin" style="left:43.73%;top:26.49%">4</span><span class="pin" style="left:22.83%;top:37.69%">5</span></div><figcaption><span class="fno">S13</span>비교표 출력 탭</figcaption><ol class="legend"><li><b>1</b><span>출력 범위 — 선택 · 분류 · 부위</span></li><li><b>2</b><span>인쇄 / PDF</span></li><li><b>3</b><span>JPG 저장</span></li><li><b>4</b><span>비교 CSV</span></li><li><b>5</b><span>A4 비교표</span></li></ol></figure>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">범위</td><td class="">선택한 재료 · 이 분류 전체 · 이 부위 전체(분류마다 표가 이어짐)</td></tr><tr><td class="">내용</td><td class="">사업 정보 → 분류별 비교표(▣) → 단가 기준 → 유의사항 → 적용 기준 및 자료 → 작성자 서명</td></tr><tr><td class="">자료 출처 줄</td><td class="">A4에서는 <b>보강 재료가 섞일 때만</b> 표에 넣고, 원본만이면 「적용 기준」 칸으로 갈음합니다(쪽 수 절약)</td></tr><tr><td class="">출력</td><td class="">인쇄 / PDF 저장(인쇄 창에서 PDF) · JPG 저장 · 비교 CSV</td></tr></tbody></table></div></div>
+<figure class="shot" id="fig-s14_a4page"><div class="frame"><img src="images/s14_a4page.webp" width="818" height="1199" loading="lazy" alt="A4 비교표 — 예제(선택한 재료 3종)"><span class="pin" style="left:69.14%;top:17.06%">1</span><span class="pin" style="left:8.35%;top:25.94%">2</span><span class="pin" style="left:8.35%;top:65.09%">3</span><span class="pin" style="left:8.35%;top:70.59%">4</span><span class="pin" style="left:8.35%;top:78.43%">5</span></div><figcaption><span class="fno">S14</span>A4 비교표 — 예제(선택한 재료 3종)</figcaption><ol class="legend"><li><b>1</b><span>출력 범위</span></li><li><b>2</b><span>비교표</span></li><li><b>3</b><span>조달청 단가</span></li><li><b>4</b><span>유의사항</span></li><li><b>5</b><span>적용 기준 및 자료</span></li></ol></figure>
+<h3 id="s3-10">3-10. 자료·확인목록 탭</h3>
+<figure class="shot" id="fig-s15_reference"><div class="frame"><img src="images/s15_reference.webp" width="1092" height="1600" loading="lazy" alt="자료 · 확인목록 탭"><span class="pin" style="left:81.27%;top:8.74%">1</span><span class="pin" style="left:77.20%;top:10.68%">2</span><span class="pin" style="left:82.92%;top:12.61%">3</span><span class="pin" style="left:2.96%;top:29.93%">4</span></div><figcaption><span class="fno">S15</span>자료 · 확인목록 탭</figcaption><ol class="legend"><li><b>1</b><span>분류 · 재료 수</span></li><li><b>2</b><span>조달청 단가 기준</span></li><li><b>3</b><span>단가 찾기 내장 건수</span></li><li><b>4</b><span>부위별 분류표</span></li></ol></figure>
+<p>내장 자료 요약(33분류 · 199종 (원본 155 · 보강 44) · 단가 2026 하반기 반기 스냅샷 (게시 2026-10-01) · 단가 찾기 2,541건 (자재 2,168 · 시공 373)), 부위별 분류표(원본 시트 · 재료 수 · 단가 연결 수), 마감재료 법령 안내(<a href="#s4-5">4-5</a>), 원본 확인목록(원문에서 확인이 필요한 표기)을 봅니다.</p>
+<h3 id="s3-11">3-11. 안내 창</h3>
+<div class="pair"><div><figure class="shot" id="fig-s17_modal"><div class="frame"><img src="images/s17_modal.webp" width="844" height="569" loading="lazy" alt="안내 창 — 이용방법"><span class="pin" style="left:4.19%;top:15.20%">1</span><span class="pin" style="left:15.09%;top:15.20%">2</span><span class="pin" style="left:26.31%;top:15.20%">3</span></div><figcaption><span class="fno">S17</span>안내 창 — 이용방법</figcaption><ol class="legend"><li><b>1</b><span>이용방법</span></li><li><b>2</b><span>표기 방식</span></li><li><b>3</b><span>자료 · 주의</span></li></ol></figure></div><div><figure class="shot" id="fig-s18_modal_calc"><div class="frame"><img src="images/s18_modal_calc.webp" width="844" height="424" loading="lazy" alt="안내 창 — 표기 방식"></div><figcaption><span class="fno">S18</span>안내 창 — 표기 방식</figcaption></figure></div></div>
+<p>오른쪽 아래 「마감재 안내」 단추로 엽니다. 이용방법 · 표기 방식(원값 그대로 · kcal 환산 · 난연 표기 배지) · 자료 · 주의(상표 이름은 원본 예시 · 사진 미사용 · 법령 안내 위치)를 담았습니다.</p>
+<h3 id="s3-12">3-12. 휴대전화 화면</h3>
+<div class="tri"><figure class="shot narrow" id="fig-s20_mobile_input"><div class="frame"><img src="images/s20_mobile_input.webp" width="390" height="844" loading="lazy" alt="휴대전화 — 탐색"></div><figcaption><span class="fno">S20</span>휴대전화 — 탐색</figcaption></figure><figure class="shot narrow" id="fig-s21_mobile_compare"><div class="frame"><img src="images/s21_mobile_compare.webp" width="390" height="844" loading="lazy" alt="휴대전화 — 비교표"></div><figcaption><span class="fno">S21</span>휴대전화 — 비교표</figcaption></figure><figure class="shot narrow" id="fig-s22_mobile_a4"><div class="frame"><img src="images/s22_mobile_a4.webp" width="390" height="844" loading="lazy" alt="휴대전화 — 비교표 출력"></div><figcaption><span class="fno">S22</span>휴대전화 — 비교표 출력</figcaption></figure></div>
+<p>카드가 한 줄로 쌓이고, 넓은 비교표는 표 안에서 옆으로 밀어 봅니다(화면 전체는 넘치지 않음). A4 비교표는 폭에 맞춰 줄여 보입니다.</p>
+</section>
+<section class="ch" id="ch4"><h2><span class="n">04</span>자료·표기 해설</h2>
+<h3 id="s4-1">4-1. 원본 비교표</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">자료</td><td class="">MANMIN 「건축마감재비교(min ver0.2)」 — 김만민 건축사 작성 비교 자료 34표(2026-03-05 정리)</td></tr><tr><td class="">범위</td><td class="">155종 · 26분류 — 성질 · 장단점 · 규격 등 원문 글자 그대로(속성 이름만 「구성·재질 · 장점 · 단점 · 규격 …」으로 통일)</td></tr><tr><td class="">작성 시점</td><td class="">표마다 다르며 2010 ~ 2013 중심 — 최신 제품 · 규격과 다를 수 있음</td></tr><tr><td class="">검증</td><td class="">도구 자료를 원본과 값마다 대조해 불일치 0 확인(원본 파일 지문 MD5 a69a5f02…, 자료 탭에 전체 표시)</td></tr><tr><td class="">뺀 것</td><td class="">원본의 옛 단가 칸 — 연도 · 조건을 알 수 없어 2026-12-03 모두 뺌(단가는 조달청 자료만)</td></tr></tbody></table></div></div>
+<h3 id="s4-2">4-2. 보강 재료</h3>
+<p>원본에 없는 요즘 마감재 44종을 7개 보강 분류(목재 · 탄성 바닥재 · 대형 세라믹 · 미장 · 외장 보드 · 내장 수장재 · 천장 · 유리 · 투광재)와 단열재 분류에 나눠 넣었습니다. 일반 기술 자료로 정리한 정성 설명(구성 · 주용도 · 특성 · 장단점 · 시공성)이며, <b>수치 · 난연 등급은 넣지 않았습니다.</b> 제품마다 성능 차이가 크므로 제조사 시험성적서 · 인증으로 확인하십시오.</p>
+<h3 id="s4-3">4-3. 조달청 단가</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">출처</td><td class="">조달청 나라장터 가격정보현황서비스(data.go.kr 15129415) — <b>2026 하반기</b> 반기 스냅샷(게시 2026-10-01)</td></tr><tr><td class="">조건</td><td class="">부가가치세 별도 · 제주 제외 · 「자재」= 자재값 · 「시공」= 재료비 + 노무비 + 경비</td></tr><tr><td class="">연결</td><td class="">재료 81종에 145건 — 같은 계열 품목이 있을 때만(억지로 맞추지 않음). 「⑥ 단가 찾기」는 전체 2,541건</td></tr><tr><td class="">읽는 법</td><td class="">규격 · 공종(자재/시공)이 서로 달라 <b>재료끼리 직접 비교하는 값이 아닙니다</b>. 재료비 0인 시공 단가는 설치비만입니다</td></tr><tr><td class="">갱신</td><td class="">관리자가 반기마다 받아 다시 내장 — 쓰는 사람은 키가 필요 없음</td></tr></tbody></table></div></div>
+<h3 id="s4-4">4-4. 표기 읽는 법</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">표기</th><th class="">뜻</th></tr></thead><tbody><tr><td class="">난연 표기 배지</td><td class="">원본의 「내화성 · 난연성 · 불연성」 글자를 불연 · 준불연 · 난연 · 가연 · 확인필요로 옮긴 것 — <b>성능 인정이 아님</b>. 배지에 마우스를 올리면 원문 글자</td></tr><tr><td class="">확인필요</td><td class="">원문이 온도 · 시간 등으로만 적혀 등급 낱말로 옮길 수 없는 것(예: 「1200℃」)</td></tr><tr><td class="">「—」</td><td class="">원본에 값 없음 · 같은 계열 단가 없음 · 보강 재료 난연 미기재</td></tr><tr><td class="">kcal 환산</td><td class="">1 kcal/(m·h·℃) = 1.163 W/(m·K) · 1 kcal/(㎡·h·℃) = 1.163 W/(㎡·K)</td></tr><tr><td class="">상표 이름</td><td class="">원본에 있던 예시 — 공공 설계에서 특정 상표를 지정하지 마십시오</td></tr></tbody></table></div></div>
+<h3 id="s4-5">4-5. 마감재료 법령 안내</h3>
+<figure class="shot" id="fig-s16_law"><div class="frame"><img src="images/s16_law.webp" width="550" height="366" loading="lazy" alt="자료 탭 — 마감재료 법령 안내"></div><figcaption><span class="fno">S16</span>자료 탭 — 마감재료 법령 안내</figcaption></figure>
+<p>자료 탭에 「건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙」 제24조(MST 291033 · 시행 2026-10-06)와 「건축법 시행령」 제61조(MST 291715 · 시행 2026-11-12)의 내부 마감 · 외벽 마감 요약을 실었습니다(2026-12-03 lawmcp 원문 대조). 요약은 찾아보기용이며 <b>대상 건축물인지 · 어느 항이 적용되는지</b>는 해당 건축물의 용도 · 규모 · 층수 · 높이와 원문으로 판단하십시오.</p>
+<div class="brk"><div class="k1"><div class="tbl"><table><thead><tr><th class="">조항</th><th class="">요약</th></tr></thead><tbody><tr><td class="">내부 마감(제1항)</td><td class="">영 제61조제1항 각 호 건축물의 거실 벽 · 반자 — 불연 · 준불연 · 난연재료. 거실에서 지상으로 통하는 주된 복도 · 계단, 강판 + 심재 복합자재는 불연 · 준불연</td></tr><tr><td class="">내부 마감(제2항)</td><td class="">지하층 거실 · 영 제61조제1항제6호 용도 거실 — 불연 · 준불연</td></tr><tr><td class="">외벽(제6항)</td><td class="">영 제61조제2항 제1 ~ 3호 · 제5호 — 불연 · 준불연(화재 확산 방지구조 기준이면 난연, 강판 + 심재 복합자재 제외) · 제6호 — 불연</td></tr><tr><td class="">외벽(제7항)</td><td class="">제1 · 3 · 5호로서 5층 이하이면서 높이 22 m 미만 — 난연(복합자재 제외). 외벽을 화재 확산 방지구조 기준에 맞게 설치하면 난연성능이 없는 재료도 가능(복합자재 제외)</td></tr><tr><td class="">외벽(제10항)</td><td class="">제4호(1층 필로티 주차) 건축물 외벽의 1 · 2층 — 불연 · 준불연</td></tr></tbody></table></div></div></div>
+<div class="warn"><b>판정하지 않습니다</b>도구의 난연 표기는 자료 글자일 뿐이어서 위 기준에 맞는지 판정할 수 없습니다. 둘 이상의 재료로 된 외벽 마감재의 실물모형시험(제8항), 복합자재 요건(제11항) 등은 제품 시험성적서로 확인하십시오.</div>
+<h3 id="s4-6">4-6. 다루지 않는 것</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">적합 판정</td><td class="">마감재료 · 외벽 · 단열재 기준 적합 여부</td></tr><tr><td class="">물량 · 공사비</td><td class="">면적 · 물량 산출, 공사비 합산(개략공사비는 MANMIN 「개략공사비」 도구)</td></tr><tr><td class="">시장 단가</td><td class="">조달청 공표값 외 시중 견적 · 할인 · 지역 차</td></tr><tr><td class="">제품 정보</td><td class="">제조사 · 모델별 성능, 사진(출처 확인 전 이미지 미사용)</td></tr></tbody></table></div></div>
+</section>
+<section class="ch" id="ch5"><h2><span class="n">05</span>실무 작업 방법</h2>
+<h3 id="s5-1">5-1. 설계 재료 선정</h3>
+<ol class="steps">
+<li><b class="t">부위 · 요구 조건 정리</b>실명 · 부위 · 기능(내수 · 내마모 · 흡음 · 단열 등)과 대상 건축물 여부(<a href="#s4-5">4-5</a>)를 먼저 정합니다.</li>
+<li><b class="t">후보 2 ~ 4종 비교</b>같은 분류에서 후보를 골라 노란 줄 위주로 비교하고, 필요하면 보강 재료(요즘 마감재)도 함께 봅니다.</li>
+<li><b class="t">근거로 남기기</b>검토 목적 「설계 재료 선정」으로 A4 비교표를 PDF로 저장해 설계 설명서 · 협의 자료에 붙입니다.</li>
+</ol>
+<h3 id="s5-2">5-2. VE 대안 비교</h3>
+<p>원안 재료와 대안 1 ~ 3을 같은 분류에서 고르고, 검토 목적을 「VE 대안 검토」로 바꿔 출력합니다. 기능 항목(장단점 · 시공성)은 비교표로, 비용은 「⑤ 단가」 · 「⑥ 단가 찾기」로 같은 규격끼리 맞춰 따로 정리합니다 — 비교표의 단가 줄을 그대로 비용 비교로 쓰지 마십시오.</p>
+<h3 id="s5-3">5-3. 시공·감리 자재 검토</h3>
+<p>자재 승인 요청이 들어오면 도구로 재료군의 일반 특성 · 단점 · 시공 주의를 확인하고, 「⑥ 단가 찾기」로 조달 단가 수준을 참고합니다. 승인 판단은 <b>제출된 시험성적서 · 품질인정 · 설계도서</b>로 하며, 도구의 표기는 확인 항목을 고르는 데만 씁니다.</p>
+</section>
+<section class="ch" id="ch6"><h2><span class="n">06</span>문제 해결·FAQ</h2>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">증상</th><th class="">확인할 것</th></tr></thead><tbody><tr><td class="">비밀번호 창만 보여요</td><td class="">도구 관리자에게 받은 비밀번호를 넣습니다 — 공용 PC면 「이 기기에서 기억」을 끕니다(<a href="#s1-3">1-3</a>)</td></tr><tr><td class="">「이 환경에서는 잠금을 풀 수 없습니다」</td><td class="">https 주소가 아닌 곳(파일로 연 사본 등)이나 아주 오래된 브라우저입니다 — 위 접속 주소를 최신 Chrome · Edge · Safari로 엽니다</td></tr><tr><td class="">비교표가 안 나와요</td><td class="">재료를 2개 이상 골랐는지 확인합니다(1개면 「하나 더 고르세요」)</td></tr><tr><td class="">다른 분류 재료와 비교하고 싶어요</td><td class="">비교는 같은 분류 안에서만 됩니다 — 항목이 다른 표에서 나왔기 때문입니다. 분류마다 따로 출력하거나 범위 「이 부위 전체」를 씁니다</td></tr><tr><td class="">검색해도 안 나와요</td><td class="">부위가 걸려 있는지(「전체 부위」), 난연 · 단가 · 자료 거르기가 켜져 있는지 확인합니다</td></tr><tr><td class="">단가가 「—」예요</td><td class="">같은 계열 조달청 품목이 없는 재료입니다 — 「⑥ 단가 찾기」로 비슷한 품목을 직접 찾습니다</td></tr><tr><td class="">시공 단가가 너무 싸요</td><td class="">「설치비, 재료값 별도」 표시면 노무비만입니다 — 자재 단가를 따로 더합니다</td></tr><tr><td class="">난연 등급이 「확인필요」예요</td><td class="">원문이 온도 등으로만 적힌 경우입니다 — 제품 시험성적서로 확인합니다</td></tr><tr><td class="">A4가 여러 쪽이에요</td><td class="">범위 「이 부위 전체」는 분류마다 표가 이어져 길어집니다 — 「선택한 재료」로 줄입니다</td></tr><tr><td class="">매뉴얼이 안 열려요</td><td class="">매뉴얼은 온라인 전용입니다 — 인터넷 연결을 확인합니다</td></tr></tbody></table></div></div>
+</section>
+<section class="ch" id="ch7"><h2><span class="n">부록</span></h2>
+<h3 id="a1">A1. 예제 입력·결과</h3>
+<div class="brk"><div class="k1"><div class="tbl"><table><thead><tr><th class="">예제</th><th class="">조건</th><th class="">비교표</th><th class="">조달청 단가</th></tr></thead><tbody><tr><td class="">세라믹타일</td><td class="">바닥 · 자기질 시유타일 · 자기질 무유타일 · 자기질 무유환원 타일</td><td class="">15줄 중 다른 줄 10</td><td class="">시유 · 무유환원 각 2건(자재), 무유 「—」</td></tr><tr><td class="">보강 재료</td><td class="">바닥 · 강마루 · SPC 바닥재 · LVT(럭셔리 비닐 타일)</td><td class="">9줄 중 다른 줄 7</td><td class="">LVT 2건(자재), 강마루 · SPC 「—」</td></tr><tr><td class="">시공 단가</td><td class="">창호·유리 · 3중 로이 유리 · 강화유리</td><td class="">9줄 중 다른 줄 7</td><td class="">3중 로이 = 커튼월 3중유리 설치 48,965원/㎡(재료 0 · 노무 48,965)</td></tr><tr><td class="">단가 찾기</td><td class="">「석고보드 9.5」 · 자재 + 시공</td><td class="">12건</td><td class="">평보드 9.5×900×1800 2,999원/㎡ 등</td></tr></tbody></table></div></div></div>
+<h3 id="a2">A2. 버전 변경 내역</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">버전</th><th class="">내용</th></tr></thead><tbody><tr><td class="">Ver-6.1 · v6.1.1 (2026-12-03)</td><td class="">사용자 매뉴얼(이 문서) 배포 · 탭 막대 「📘 매뉴얼」 단추 연결 · 서비스워커 캐시 이름 올림 · CSV 출처 판 표기 — 비교 · 자료 · 인쇄 · 잠금 불변</td></tr><tr><td class="">Ver-6.1 · v6.1.0 (2026-12-03)</td><td class="">신규 — 원본 155종 + 보강 44종 · 같은 분류 나란히 비교 · 조달청 2026 하반기 단가 · 단가 찾기 · A4 비교표 · CSV · 이용 잠금. A-09 블라인드 교차검증 반영(폴리카보네이트 문구 · 외벽 마감 요약 · 시공 단가 재료/노무 표시 · 비교표 안내)</td></tr></tbody></table></div></div>
+<h3 id="a3">A3. 용어</h3>
+<div class="brk"><div class="k1"><div class="tbl"><table><thead><tr><th class="">용어</th><th class="">뜻</th></tr></thead><tbody><tr><td class="">원본 비교표</td><td class="">MANMIN 「건축마감재비교(min ver0.2)」 — 이 도구 성질 · 장단점 값의 원문</td></tr><tr><td class="">보강 재료</td><td class="">원본에 없는 요즘 마감재를 일반 기술 자료로 정리한 정성 설명</td></tr><tr><td class="">분류</td><td class="">원본 비교표의 표 단위 — 비교는 같은 분류 안에서만</td></tr><tr><td class="">자재 단가</td><td class="">조달청 시설공통자재 가격 — 자재값</td></tr><tr><td class="">시공 단가</td><td class="">조달청 시장시공가격 — 재료비 + 노무비 + 경비</td></tr><tr><td class="">반기 스냅샷</td><td class="">조달청이 반기마다 공표한 값을 한 번 받아 내장한 것</td></tr><tr><td class="">난연 표기</td><td class="">원본 글자를 등급 낱말로 옮긴 자료 표기 — 성능 인정 아님</td></tr></tbody></table></div></div></div>
+</section></main></div>
+<footer class="foot">© 2026 김만민 건축사 · ㈜대성건축사사무소 · 마감재 비교 사용자 매뉴얼 Ver-6.1 · MANMIN 건축마감재비교 ver0.2 · 조달청 나라장터 가격정보 · 피난 · 방화구조 규칙 제24조 <span class="rev">· 첫 판 2026-12-03</span></footer>
+<div class="pfoot"><span>마감재 비교 사용자 매뉴얼 Ver-6.1</span><span>2026-12-03</span></div>
+<div id="lb" role="dialog" aria-label="그림 확대"><img alt=""></div>
+<button class="totop" aria-label="맨 위로">↑</button>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),li=lb.querySelector('img');
+  document.querySelectorAll('figure.shot .frame').forEach(function(f){f.addEventListener('click',function(){li.src=f.querySelector('img').src;li.alt=f.querySelector('img').alt;lb.classList.add('open');});});
+  lb.addEventListener('click',function(){lb.classList.remove('open');li.removeAttribute('src');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
+  document.querySelector('.totop').addEventListener('click',function(){window.scrollTo(0,0);});
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'0px 0px -70% 0px'});
+    document.querySelectorAll('section.ch,h3[id]').forEach(function(s){io.observe(s);});
+  }
+})();
+/* 좁은 화면 표 쌓기 준비: 숫자 칸이 없는 표에 stack 표시, 각 칸에 머리글(data-th) 복사 */
+(function(){document.querySelectorAll('.tbl').forEach(function(t){var tb=t.querySelector('table');if(!tb||!tb.tHead)return;
+ if(tb.querySelector('td.num,th.num'))return;var hs=[].map.call(tb.tHead.rows[0].cells,function(c){return c.textContent.trim()});
+ [].forEach.call(tb.tBodies[0].rows,function(r){[].forEach.call(r.cells,function(c,i){if(hs[i])c.setAttribute('data-th',hs[i])})});t.classList.add('stack');if(hs.length===2)t.classList.add('c2')})})();
+/* v-mh1 D3 읽기 진행 막대 · D4 좁은 화면 목차 접힘 */
+(function(){var b=document.querySelector('.mh-prog i');if(b){var f=function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';};addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();}
+ var d=document.querySelector('nav.toc details'),mq=matchMedia('(max-width:1024px)');if(d){var s=function(){d.open=!mq.matches;};s();(mq.addEventListener?mq.addEventListener('change',s):mq.addListener(s));
+ d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(mq.matches)d.open=false;});});}})();
+</script>
+</body></html>
