@@ -1,7 +1,7 @@
 {
   "name": "MANMIN 마감비교",
   "short_name": "마감비교",
-  "description": "외벽 · 내벽 · 바닥 · 천장 · 지붕 · 방수 · 창호 · 단열 33분류 199종 마감재를 같은 분류끼리 나란히 비교하고 조달청 단가와 함께 A4 비교표로 출력하는 재료 선정 참고 도구 | ARCHITECT KIM MANMIN",
+  "description": "외벽 · 내벽 · 바닥 · 천장 · 지붕 · 방수 · 창호 · 단열 33분류 224종 마감재를 같은 분류끼리 나란히 비교하고 조달청 단가와 함께 A4 비교표로 출력하는 재료 선정 참고 도구 | ARCHITECT KIM MANMIN",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
